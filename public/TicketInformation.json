@@ -1,0 +1,128 @@
+[
+  {
+    "id": 1,
+    "title": "Login Issue",
+    "description": "User cannot login using email credentials.",
+    "customer": "John Smith",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-01-15T10:32:00Z"
+  },
+  {
+    "id": 2,
+    "title": "Payment Gateway Error",
+    "description": "Card payment failing repeatedly.",
+    "customer": "Emily Brown",
+    "priority": "Critical",
+    "status": "In Progress",
+    "createdAt": "2025-01-16T09:15:00Z"
+  },
+  {
+    "id": 3,
+    "title": "Website Loading Slow",
+    "description": "Website performance degraded on mobile devices.",
+    "customer": "David Wilson",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-01-17T14:20:00Z"
+  },
+  {
+    "id": 4,
+    "title": "Emails Not Sending",
+    "description": "Verification emails not being received.",
+    "customer": "Sarah Lee",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-01-18T11:45:00Z"
+  },
+  {
+    "id": 5,
+    "title": "Password Reset Link Broken",
+    "description": "Password reset link shows 404 error.",
+    "customer": "Michael Johnson",
+    "priority": "Low",
+    "status": "Resolved",
+    "createdAt": "2025-01-19T16:00:00Z"
+  },
+  {
+    "id": 6,
+    "title": "App Crashes on Login",
+    "description": "Mobile app crashes right after login screen.",
+    "customer": "Olivia Martinez",
+    "priority": "Critical",
+    "status": "In Progress",
+    "createdAt": "2025-01-20T08:25:00Z"
+  },
+  {
+    "id": 7,
+    "title": "Double Billing Issue",
+    "description": "User charged twice for a single subscription.",
+    "customer": "Daniel Garcia",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-01-21T13:10:00Z"
+  },
+  {
+    "id": 8,
+    "title": "Dashboard Chart Bug",
+    "description": "Dashboard charts are not displaying correctly.",
+    "customer": "Sophia Taylor",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-01-22T07:50:00Z"
+  },
+  {
+    "id": 9,
+    "title": "Account Suspension Error",
+    "description": "Account suspended without proper reason.",
+    "customer": "James Anderson",
+    "priority": "Low",
+    "status": "Resolved",
+    "createdAt": "2025-01-23T12:30:00Z"
+  },
+  {
+    "id": 10,
+    "title": "Data Sync Problem",
+    "description": "User data not syncing between mobile and desktop.",
+    "customer": "Ava Thompson",
+    "priority": "High",
+    "status": "In Progress",
+    "createdAt": "2025-01-24T18:40:00Z"
+  },
+  {
+    "id": 11,
+    "title": "Notification Delayed",
+    "description": "Push notifications arriving late.",
+    "customer": "Lucas Martin",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-01-25T09:00:00Z"
+  },
+  {
+    "id": 12,
+    "title": "Form Validation Error",
+    "description": "Form fields showing incorrect validation messages.",
+    "customer": "Emma Rodriguez",
+    "priority": "Low",
+    "status": "Open",
+    "createdAt": "2025-01-26T11:22:00Z"
+  },
+  {
+    "id": 13,
+    "title": "Search Function Not Working",
+    "description": "Global search is not returning any result.",
+    "customer": "Henry Cooper",
+    "priority": "High",
+    "status": "In Progress",
+    "createdAt": "2025-01-27T14:58:00Z"
+  },
+  {
+    "id": 14,
+    "title": "File Upload Failed",
+    "description": "Customer cannot upload PDF and image files.",
+    "customer": "Grace Hall",
+    "priority": "Critical",
+    "status": "Open",
+    "createdAt": "2025-01-28T17:45:00Z"
+  }
+]
